@@ -1,0 +1,5 @@
+/* НЕОМОРФИЗМ — ответственный: ________
+ * Работаем только внутри body[data-theme="neo"].
+ * Добавьте парные мягкие тени, выпуклые кнопки, вдавленные поля.
+ */
+body[data-theme="neo"]{--page:#e7e8ed;--surface:#e7e8ed;--surface2:#e7e8ed;--text:#333846;--accent:#6e8cff;--accent2:#ff8d4f}body[data-theme="neo"] .mock,body[data-theme="neo"] .controls{border:0;border-radius:22px;box-shadow:8px 8px 18px #c4c6ce,-8px -8px 18px #fff}body[data-theme="neo"] .controls input{background:#e7e8ed;color:#333;box-shadow:inset 4px 4px 8px #c5c7cf,inset -4px -4px 8px #fff}

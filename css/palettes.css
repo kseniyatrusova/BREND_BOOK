@@ -1,0 +1,6 @@
+/* Shared palettes: theme files define the look; these tokens set color. */
+body[data-theme][data-palette="signal"]{--page:#11131a;--surface:#191d27;--surface2:#222735;--text:#f3f0e9;--muted:#a7a9b5;--accent:#c8ff00;--accent2:#ff38bd;--line:#353949}
+body[data-theme][data-palette="relic"]{--page:#171316;--surface:#211a1b;--surface2:#302426;--text:#f0e6d4;--muted:#b8a999;--accent:#b23a32;--accent2:#c6a36a;--line:#80614e}
+body[data-theme][data-palette="soft"]{--page:#e7e8ed;--surface:#e7e8ed;--surface2:#e7e8ed;--text:#333846;--muted:#606879;--accent:#6e8cff;--accent2:#ff8d4f;--line:#e7e8ed}
+body[data-theme="neo"]{--shadow:8px 8px 18px #c4c6ce,-8px -8px 18px #fff}
+.layout-editorial .poster{background-image:linear-gradient(180deg,transparent 42%,var(--page) 100%);text-align:left}.layout-editorial .social{background-image:linear-gradient(135deg,var(--accent),transparent 48%)}

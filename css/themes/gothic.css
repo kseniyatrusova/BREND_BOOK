@@ -1,0 +1,6 @@
+/* ГОТИКА — ответственный: ________
+ * Работаем только внутри body[data-theme="gothic"].
+ * Добавьте гравюрные рамки, орнаменты и мечевидные детали.
+ * Не забывайте проверять поддержку кириллицы выбранным шрифтом.
+ */
+body[data-theme="gothic"]{--accent:#b23a32;--accent2:#c6a36a;--page:#171316}body[data-theme="gothic"] .mock{border:3px double var(--accent2);box-shadow:inset 0 0 0 5px #171316}body[data-theme="gothic"] .business-back{clip-path:polygon(0 0,95% 0,100% 15%,100% 85%,95% 100%,0 100%)}

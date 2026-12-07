@@ -1,0 +1,5 @@
+/* КИБЕРПАНК — ответственный: ________
+ * Работаем только внутри body[data-theme="cyberpunk"].
+ * Добавьте HUD-графику, неон, техносетку, скошенные углы.
+ */
+body[data-theme="cyberpunk"]{--accent:#c8ff00;--accent2:#ff38bd}body[data-theme="cyberpunk"] .mock{clip-path:polygon(0 12px,12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
